@@ -35,7 +35,7 @@ header {
   border-radius: 5px;
 }
 
-@media screen and (max-width: 680px) {
+@media screen and (max-width: 480px) {
   .navigation{
       display: none;
   }
