@@ -1,4 +1,5 @@
-import { useSearchParams,useLocation } from "react-router-dom";
+// import { useSearchParams,useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 
 export const ProductList = () => {
   // const [searchParams] = useSearchParams();
@@ -8,6 +9,8 @@ export const ProductList = () => {
   // console.log(searchParams.get('keyword'),searchParams.get('instock'),searchParams.get('rating'),);
   
   return (
-    <div className="component">ProductList</div>
+    <main>
+      <div className="component">ProductList</div>
+    </main>
   )
 }

@@ -5,6 +5,8 @@ export const ProductDetail = () => {
   console.log(params);
   
   return (
-    <div className="component">{params.id} - ProductDetail</div>
+    <main>
+      <div className="component">{params.id} - ProductDetail</div>
+    </main>
   )
 }
