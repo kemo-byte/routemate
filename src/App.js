@@ -8,6 +8,7 @@ import { Footer } from './components/Footer';
 
 import './App.css';
 import { Admin } from './components/Admin';
+import { PageNotFound } from './components/PageNotFound';
 
 function App() {
   const user = true;
@@ -21,6 +22,7 @@ function App() {
             <Route path='/products/:id' element={<ProductDetail />}/>  
             <Route path='/contact' element={<Contact />}/>  
             <Route path='/admin' element={user ? <Admin />: <Navigate to="/products" />}/>  
+            <Route path='*' element={<PageNotFound title="404"/>} />
           </Routes>
         </main>
       <Footer />
